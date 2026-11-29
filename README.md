@@ -272,7 +272,7 @@ A3-Gestao-e-Qualidade-de-Software/
 |---|---|---|---|
 | Guilherme Bauer | 10724268566 | [@GuiBauer06](https://github.com/GuiBauer06) | PREENCHER |
 | Gustavo Godinho | 10724268995 | [@gustavo-godinhounisul](https://github.com/gustavo-godinhounisul) | PREENCHER |
-| Juan Natan dos Passos | 10724268997 | [@JuanNatan](https://github.com/JuanNatan) | PREENCHER |
+| Juan Natan dos Passos | 10724268997 | [@JuanNatan](https://github.com/JuanNatan) | Validação de nome e e-mail (RF01), serviço de cadastro de aluno com validação de dados e CPF único (RF01 e RN01) e testes unitários correspondentes; revisão de Pull Requests |
 | Vitor Fabiano da Silva | 10724262853 | [@silvavitooor](https://github.com/silvavitooor) | Estrutura do projeto, pipeline de CI e cobertura, camada de persistência (repositório de alunos), testes de integração do fluxo, regra de situação do aluno (RN03) e documentação (README e plano de testes) |
 | Vitor Steinbach | 10724268585 | [@steinbachvitor](https://github.com/steinbachvitor) | PREENCHER |
 
