@@ -270,7 +270,7 @@ A3-Gestao-e-Qualidade-de-Software/
 
 | Nome | RA / Matrícula | GitHub | Perfil |
 |---|---|---|---|
-| Guilherme Bauer | 10724268566 | [@GuiBauer06](https://github.com/GuiBauer06) | PREENCHER |
+| Guilherme Bauer | 10724268566 | [@GuiBauer06](https://github.com/GuiBauer06) | Licença do projeto (LICENSE), validação e normalização de CPF (RN01), serviço de edição de alunos com validações (RF03) e testes unitários com Vitest|
 | Gustavo Godinho | 10724268995 | [@gustavo-godinhounisul](https://github.com/gustavo-godinhounisul) | Administração do repositório, busca de alunos (RF02), configuração do ESLint e proteção da branch `main` (quality gate) e testes de sistema com Playwright (E2E) |
 | Juan Natan dos Passos | 10724268997 | [@JuanNatan](https://github.com/JuanNatan) | Desenvolvedor: validação de nome e e-mail (RF01), serviço de cadastro de aluno com CPF único (RF01 e RN01) e testes unitários correspondentes; commits alternados de teste e código |
 | Vitor Fabiano da Silva | 10724262853 | [@silvavitooor](https://github.com/silvavitooor) | Estrutura do projeto, pipeline de CI e cobertura, camada de persistência (repositório de alunos), testes de integração do fluxo, regra de situação do aluno (RN03) e documentação (README e plano de testes) |
