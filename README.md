@@ -145,8 +145,8 @@ A proteção do `main` está ativa: a junção de um Pull Request fica bloqueada
 
 | Evidência | Link |
 |---|---|
-| Pull Request bloqueado pelo quality gate | PREENCHER |
-| Pull Request aprovado pelo quality gate | PREENCHER |
+| Pull Request bloqueado pelo quality gate | [#7](https://github.com/gustavo-godinhounisul/A3-Gestao-e-Qualidade-de-Software/pull/7) (falha inicial no ESLint antes da correção em `package.json`) |
+| Pull Request aprovado pelo quality gate | [#19](https://github.com/gustavo-godinhounisul/A3-Gestao-e-Qualidade-de-Software/pull/19) |
 
 ## ⚙️ Como configurar e executar
 
@@ -271,7 +271,7 @@ A3-Gestao-e-Qualidade-de-Software/
 | Nome | RA / Matrícula | GitHub | Perfil |
 |---|---|---|---|
 | Guilherme Bauer | 10724268566 | [@GuiBauer06](https://github.com/GuiBauer06) | PREENCHER |
-| Gustavo Godinho | 10724268995 | [@gustavo-godinhounisul](https://github.com/gustavo-godinhounisul) | PREENCHER |
+| Gustavo Godinho | 10724268995 | [@gustavo-godinhounisul](https://github.com/gustavo-godinhounisul) | Administração do repositório, busca de alunos (RF02), configuração do ESLint e proteção da branch `main` (quality gate) e testes de sistema com Playwright (E2E) |
 | Juan Natan dos Passos | 10724268997 | [@JuanNatan](https://github.com/JuanNatan) | PREENCHER |
 | Vitor Fabiano da Silva | 10724262853 | [@silvavitooor](https://github.com/silvavitooor) | Estrutura do projeto, pipeline de CI e cobertura, camada de persistência (repositório de alunos), testes de integração do fluxo, regra de situação do aluno (RN03) e documentação (README e plano de testes) |
 | Vitor Steinbach | 10724268585 | [@steinbachvitor](https://github.com/steinbachvitor) | PREENCHER |
